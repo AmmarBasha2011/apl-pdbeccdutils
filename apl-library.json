@@ -1,20 +1,20 @@
 {
-  "name": "pdbeccdutils",
-  "package": "pdbeccdutils",
-  "version": "1.0.0",
-  "title": "مكتبة pdbeccdutils — مكتبة pdbeccdutils للغة APL للغة APL",
-  "description": "مكتبة pdbeccdutils للغة APL. كلمات عربية للغة APL تلف حزمة pdbeccdutils.",
-  "entry": "pdbeccdutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pdbeccdutils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pdbeccdutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pdbeccdutils"
+ "name": "pdbeccdutils",
+ "package": "pdbeccdutils",
+ "version": "1.0.0",
+ "title": "مكتبة pdbeccdutils للغة APL",
+ "description": "مكتبة pdbeccdutils للغة APL. كلمات عربية للغة APL تلف حزمة pdbeccdutils.",
+ "entry": "pdbeccdutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pdbeccdutils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pdbeccdutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pdbeccdutils"
 }
